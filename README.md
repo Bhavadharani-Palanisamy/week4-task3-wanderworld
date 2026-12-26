@@ -1,16 +1,89 @@
-# React + Vite
+# 🌍 WanderWorld – Travel Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+WanderWorld is a responsive travel website built using React and React Router DOM. It allows users to explore beautiful destinations, view destination details, and manage their travel bookings.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Home page with an attractive travel banner.
+- About page introducing WanderWorld.
+- Destinations page with destination cards and prices.
+- Individual destination details pages.
+- Login functionality.
+- Protected dashboard routes.
+- Nested routing using React Router DOM.
+- My Bookings page to view reservations.
+- Book and cancel travel bookings.
+- Dynamic booking count.
+- Custom 404 – Page Not Found page.
+- Indian Rupee (₹) pricing.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- Vite
+- Local Storage
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── components/
+├── layouts/
+├── pages/
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## ⚙️ Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Bhavadharani-Palanisamy/week4-task3-wanderworld.git
+```
+
+2. Open the project folder:
+
+```bash
+cd week4-task3-wanderworld
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in the terminal.
+
+## 🔐 Demo Login
+
+This project uses browser Local Storage for demonstration authentication.
+
+You can log in using any valid email address and password.
+
+## 📌 Project Purpose
+
+This project was developed as part of my Week 4 internship task to practise React fundamentals, routing, nested layouts, protected routes, and component-based development.
+
+## 👩‍💻 Developer
+
+**Bhavadharani Palanisamy**
+
+GitHub: [Bhavadharani-Palanisamy](https://github.com/Bhavadharani-Palanisamy)
+
+---
+
+⭐ Thank you for visiting WanderWorld!
